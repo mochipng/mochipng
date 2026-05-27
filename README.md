@@ -10,7 +10,7 @@ SkillsUSA PA District 11 Web Design & Development Champion
 </p>
 
 <p align = center>
-17 y.o., KOR / ENG (EST) <br>
+18 y.o., KOR / ENG (EST) <br>
 Art, design, animation, programming
 </p>
 
