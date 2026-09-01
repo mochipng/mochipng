@@ -4,8 +4,8 @@
 <br>
 
 <p align = center>
-Computer Science Student (NCSU) <br>
-Self taught full-stack web & software developer | Homelabs, networking, cybersecurity <br>
+Computer Science Student (MCTI -> NCSU) <br>
+Full-stack web & software developer | Homelabbing, networking, cybersecurity <br>
 SkillsUSA PA District 11 Web Design & Development Champion
 </p>
 
