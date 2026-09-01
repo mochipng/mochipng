@@ -4,7 +4,7 @@
 <br>
 
 <p align = center>
-Computer Science Student (MCTI -> NCSU) <br>
+Computer Science Student (MCTI -> NCSU) <3 Golang <br>
 Full-stack web & software developer | Homelabbing, networking, cybersecurity <br>
 SkillsUSA PA District 11 Web Design & Development Champion
 </p>
