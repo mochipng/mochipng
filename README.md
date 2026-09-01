@@ -4,8 +4,8 @@
 <br>
 
 <p align = center>
-Computer Information Science Student (HS Senior) <br>
-Self taught full-stack web & software dev <br>
+Computer Science Student (NCSU) <br>
+Self taught full-stack web & software developer | Homelabs, networking, cybersecurity <br>
 SkillsUSA PA District 11 Web Design & Development Champion
 </p>
 
