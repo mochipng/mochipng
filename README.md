@@ -1,6 +1,6 @@
 <img align="right" width="300" src="./assets/terminal-dark.svg" alt="Terminal intro">
 
-# Hi, I'm Lily 💌 | 18y.o., 한국어 - English
+# Hi, I'm Lily 💌 |&emsp;&emsp;&emsp;18y.o., 한국어 - English
 ### CS & CyberSec student @ NC State (RDU / NYC) 📍
 - Focused on infrastructure, networking, and security
 - Full-stack web & software developer, designer
@@ -19,6 +19,11 @@ Currently building a Kubernetes homelab and contributing to Vitess.
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=kubernetes,docker,ubuntu,bash,powershell,git,github,mysql,go,py,java,swift,wasm,js,html,css,figma,md,vscode,gamemakerstudio&perline=10" alt="My Skills">
   </a>
+
+<a href="https://www.credly.com/badges/5760f8bd-eb53-4b1c-b143-bb13f6adf44d/public_url">
+  <img src="https://images.credly.com/size/680x680/images/80d8a06a-c384-42bf-ad36-db81bce5adce/blob" width="120" alt="CompTIA Security+ Lily Lord">
+</a>
+  
 </p>
 
 <br clear="right">
