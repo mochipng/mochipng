@@ -20,7 +20,7 @@ Art, design, animation, programming
 
 <p align = center>Programming & General Tech</p>
 <div align = center>
-  [![My Skills](https://skillicons.dev/icons?i=apple,bash,css,docker,figma,gamemakerstudio,git,github,gmail,go,html,java,js,kubernetes,md,powershell,py,swift,ubuntu,vscode,windows,wasm)](https://skillicons.dev)
+  [![My Skills](https://skillicons.dev/icons?i=kubernetes,docker,ubuntu,bash,powershell,git,github,go,py,java,swift,wasm,js,html,css,figma,md,vscode,gamemakerstudio&perline=10)](https://skillicons.dev)
 </div> <br>
 
 <p align = center>Art & Design</p>
