@@ -1,34 +1,24 @@
+<img align="right" width="300" src="./assets/terminal-dark.svg" alt="Terminal intro">
 
-# MOCHIPNG - LILY LORD (릴리)
+# Hi, I'm Lily 💌 | 18y.o., 한국어 - English
+### CS & CyberSec student @ NC State (RDU / NYC) 📍
+- Focused on infrastructure, networking, and security
+- Full-stack web & software developer, designer
+- Student teacher, peer mentor, guest speaker
+- SkillsUSA PA District 11 Web Design & Development Champion
 
-<br>
 
-<p align = center>
-Computer Science Student (MCTI -> NCSU) <3 Golang <br>
-Full-stack web & software developer | Homelabbing, networking, cybersecurity <br>
-SkillsUSA PA District 11 Web Design & Development Champion
-</p>
+Currently building a Kubernetes homelab and contributing to Vitess.
 
-<p align = center>
-18 y.o., KOR / ENG (EST) <br>
-Art, design, animation, programming
-</p>
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=E63946&center=true&vCenter=true&width=500&pause=800&lines=Kubernetes+%E2%98%B8;Docker+%26+Linux;Go+%7C+Python+%7C+Bash;Git+%26+GitHub;MySQL+%26+Vitess;HTML+%7C+CSS+%7C+JavaScript;Figma+%26+Web+Design)
+
+
+<br clear="right">
 
 ## TECH STACK
 
-<br>
-
-<p align="center">Programming & General Tech</p>
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=kubernetes,docker,ubuntu,bash,powershell,git,github,mysql,go,py,java,swift,wasm,js,html,css,figma,md,vscode,gamemakerstudio&perline=10" alt="My Skills">
   </a>
 </p>
-
-<p align = center>Art & Design</p>
-<div align = center>
-  <img alt="Alt text" src="https://img.shields.io/badge/Figma-F24E1E.svg?style=for-the-badge&logo=Figma&logoColor=white"/>
-  <img alt="Alt text" src="https://img.shields.io/badge/Affinity-222324.svg?style=for-the-badge&logo=Affinity&logoColor=white"/>
-  <img alt="Alt text" src="https://img.shields.io/badge/Notion-000000.svg?style=for-the-badge&logo=Notion&logoColor=white"/>
-</div>
-
