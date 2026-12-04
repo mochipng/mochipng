@@ -21,7 +21,7 @@ Art, design, animation, programming
 <p align="center">Programming & General Tech</p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kubernetes,docker,ubuntu,bash,powershell,git,github,go,py,java,swift,wasm,js,html,css,figma,md,vscode,gamemakerstudio&perline=10" alt="My Skills">
+    <img src="https://skillicons.dev/icons?i=kubernetes,docker,ubuntu,bash,powershell,git,github,mysql,go,py,java,swift,wasm,js,html,css,figma,md,vscode,gamemakerstudio&perline=10" alt="My Skills">
   </a>
 </p>
 
