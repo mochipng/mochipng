@@ -18,10 +18,12 @@ Art, design, animation, programming
 
 <br>
 
-<p align = center>Programming & General Tech</p>
-<div align = center>
-  [![My Skills](https://skillicons.dev/icons?i=kubernetes,docker,ubuntu,bash,powershell,git,github,go,py,java,swift,wasm,js,html,css,figma,md,vscode,gamemakerstudio&perline=10)](https://skillicons.dev)
-</div> <br>
+<p align="center">Programming & General Tech</p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=kubernetes,docker,ubuntu,bash,powershell,git,github,go,py,java,swift,wasm,js,html,css,figma,md,vscode,gamemakerstudio&perline=10" alt="My Skills">
+  </a>
+</p>
 
 <p align = center>Art & Design</p>
 <div align = center>
