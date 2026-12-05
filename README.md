@@ -12,8 +12,10 @@
 
 *Currently building a Kubernetes homelab & working on my personal website.*
 
-![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=E63946&height=30&center=true&vCenter=true&width=500&pause=800&lines=Kubernetes+%E2%98%B8;Docker+%26+Linux;Go+%7C+Python+%7C+Java;Git+%26+GitHub;Bash+%26+Powershell;HTML+%7C+CSS+%7C+JavaScript)
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=E63946&height=35&center=true&vCenter=true&width=500&pause=800&lines=Kubernetes+%E2%98%B8;Docker+%26+Linux;Go+%7C+Python+%7C+Java;Git+%26+GitHub;Bash+%26+Powershell;HTML+%7C+CSS+%7C+JavaScript)
 <hr>
+
+<h3 align="center">Current Tech Stack</h3>
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -26,6 +28,7 @@
   
 </p>
 
-<h2 align="center">Current Tech Stack</h2>
-
 <br clear="right">
+
+<p align="center"><a href="mailto:lflord@ncsu.edu">Email</a>&emsp;•&emsp;<a href="www.linkedin.com/in/lilyfaithlord">LinkedIn</a>&emsp;•&emsp;<a href="">Resume (12/26)</a>&emsp;•&emsp;<a href="">TIL Notes</a>&emsp;</p>
+<!--Later add link to personal website, search of Vitess contributions, Homelab config repo-->
