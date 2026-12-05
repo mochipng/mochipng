@@ -1,6 +1,9 @@
 <img align="right" width="300" src="./assets/terminal-dark.svg" alt="Terminal intro">
 
-# Hi, I'm Lily 💌 |&emsp;&emsp;18y.o., 한국어 - English
+<img align="right" src="https://img.shields.io/badge/18_y.o._·_한국어_--_English-1B2A4A?style=flat-square&labelColor=1B2A4A&color=1B2A4A">
+
+# Hi, I'm Lily 💌
+# Hi, I'm Lily 💌 | <section align="right">18y.o., 한국어 - English</section>
 ### CS & CyberSec student @ NC State (RDU / NYC) 📍
 - Focused on infrastructure, networking, and security
 - Full-stack web & software developer, designer
